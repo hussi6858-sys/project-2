@@ -1,0 +1,16 @@
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\bin\Debug\ContactBook.exe.config
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\bin\Debug\ContactBook.exe
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\bin\Debug\ContactBook.pdb
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook.csproj.AssemblyReference.cache
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactWindow.baml
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\MainWindow.baml
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactWindow.g.cs
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\MainWindow.g.cs
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\App.g.cs
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook_MarkupCompile.cache
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook.g.resources
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook.Properties.Resources.resources
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook.csproj.GenerateResource.cache
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook.csproj.CoreCompileInputs.cache
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook.exe
+C:\Users\sh\Desktop\visual section\Project\final\ContactBook\obj\Debug\ContactBook.pdb

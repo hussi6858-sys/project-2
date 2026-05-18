@@ -1,0 +1,69 @@
+﻿<Window x:Class="ContactBook.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Contact Book"
+        Height="450"
+        Width="600">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+
+            <RowDefinition Height="Auto"/>
+
+            <RowDefinition Height="*"/>
+
+            <RowDefinition Height="Auto"/>
+
+        </Grid.RowDefinitions>
+
+        <TextBox Grid.Row="0"
+                 Height="30"
+                 Margin="0,0,0,10"
+                 Text="{Binding SearchText,
+                        UpdateSourceTrigger=PropertyChanged}"/>
+
+        <ListBox Grid.Row="1"
+                 ItemsSource="{Binding FilteredContacts}"
+                 SelectedItem="{Binding SelectedContact}">
+
+            <ListBox.ItemTemplate>
+
+                <DataTemplate>
+
+                    <StackPanel Orientation="Horizontal">
+
+                        <TextBlock Text="{Binding Name}"
+                                   Width="150"/>
+
+                        <TextBlock Text="{Binding Phone}"
+                                   Width="150"/>
+
+                    </StackPanel>
+
+                </DataTemplate>
+
+            </ListBox.ItemTemplate>
+
+        </ListBox>
+
+        <StackPanel Grid.Row="2"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    Margin="0,10">
+
+            <Button Content="Add Contact"
+                    Width="120"
+                    Margin="5"
+                    Command="{Binding AddContactCommand}"/>
+
+            <Button Content="Delete Contact"
+                    Width="120"
+                    Margin="5"
+                    Command="{Binding DeleteContactCommand}"/>
+
+        </StackPanel>
+
+    </Grid>
+
+</Window>
